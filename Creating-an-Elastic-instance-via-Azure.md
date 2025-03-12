@@ -1,4 +1,6 @@
-## ELK Stack Configuration via Azure
+# ELK Stack Configuration via Azure
+
+## Configuring Elastic and Kibana instances
 
 Add a [Elastic Cloud (Elasticsearch) – An Azure Native ISV Service](https://www.elastic.co/guide/en/cloud/current/ec-azure-marketplace-native.html) resource. The resource is named `sm-elk` in this document.
 
@@ -16,7 +18,7 @@ It's not clear where to acquire the elastic user's password so generate a new on
 
 ![image](https://github.com/user-attachments/assets/d2b09d74-3e54-4868-92bd-92c92d79a354)
 
-### Fleet Usage
+## Fleet Usage
 
 Navigate to the Fleet area of Kibana. Then create a policy named SaltMiner. Don't worry about the details of this policy. We're only creating it so that we can acquire an enrollment token.
 
