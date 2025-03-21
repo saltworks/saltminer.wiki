@@ -2,7 +2,7 @@ Welcome to the saltminer wiki!
 
 
 Table of Contents:
-* System Requirements
+* [System Requirements](System-Requirements)
 * Installation
   * Create an Elastic Search and Kibana instance for SaltMiner
   * Install SaltMiner using Docker
