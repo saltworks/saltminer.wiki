@@ -8,7 +8,9 @@ Table of Contents:
     * [Creating an Elastic instance via Azure](Creating-an-Elastic-instance-via-Azure)
   * Install SaltMiner using Docker
 * Penetration Testing module
-  * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module) 
+  * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
+  * Pentest Reporting
+    * Configuring comment section
 
 Links:
 * [SaltMiner Videos on YouTube](https://www.youtube.com/watch?v=ZJEZx8_R_ag&list=PLyNtjF4T0Sdg6ACqK-CW5g32THzveJXIL)
