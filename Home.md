@@ -2,7 +2,7 @@ Welcome to the saltminer wiki!
 
 
 Table of Contents:
-* [System Requirements](System-Requirements)
+* [1.0.0 System Requirements](1.0.0-System-Requirements)
 * Installation
   * Create an Elastic Search and Kibana instance for SaltMiner
     * [Creating an Elastic instance via Azure](Creating-an-Elastic-instance-via-Azure)
