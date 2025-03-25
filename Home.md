@@ -10,7 +10,7 @@ Table of Contents:
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
-    * [Configuring comment section]()
+    * [Configuring comment section](PenTest-reporting-%E2%80%90-Configuring-comment-section)
 
 Links:
 * [SaltMiner Videos on YouTube](https://www.youtube.com/watch?v=ZJEZx8_R_ag&list=PLyNtjF4T0Sdg6ACqK-CW5g32THzveJXIL)
