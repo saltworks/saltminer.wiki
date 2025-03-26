@@ -10,6 +10,7 @@ Table of Contents:
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
   * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
+  * [Engagements](Engagements)
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
