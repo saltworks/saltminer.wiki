@@ -7,6 +7,7 @@ Table of Contents:
   * Create an Elastic Search and Kibana instance for SaltMiner
     * [Creating an Elastic instance via Azure](Creating-an-Elastic-instance-via-Azure)
   * Install SaltMiner using Docker
+* [SaltMiner Schema](SaltMiner Schema)
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
