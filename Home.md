@@ -14,6 +14,7 @@ Table of Contents:
   * [Assets](Assets)
   * [Issues](Issues)
   * [Scans](Scans)
+  * [Ingest Pipelines](Ingest-Pipelines)
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
