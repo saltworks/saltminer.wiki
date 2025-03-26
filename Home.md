@@ -13,6 +13,7 @@ Table of Contents:
   * [Engagements](Engagements)
   * [Assets](Assets)
   * [Issues](Issues)
+  * [Scans](Scans)
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
