@@ -12,6 +12,7 @@ Table of Contents:
   * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
   * [Engagements](Engagements)
   * [Assets](Assets)
+  * [Issues](Issues)
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
