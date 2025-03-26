@@ -8,6 +8,7 @@ Table of Contents:
     * [Creating an Elastic instance via Azure](Creating-an-Elastic-instance-via-Azure)
   * Install SaltMiner using Docker
 * [SaltMiner Schema](SaltMiner-Schema)
+  * [ECS Base Fields](ECS-Base-Fields)
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
