@@ -9,6 +9,7 @@ Table of Contents:
   * Install SaltMiner using Docker
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
+  * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
 * Penetration Testing module
   * [Engagement Lifecycle in PenTest Module](Engagement-Lifecycle-in-PenTest-Module)
   * Pentest Reporting
