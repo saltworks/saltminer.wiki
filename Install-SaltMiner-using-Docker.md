@@ -49,11 +49,6 @@ Ensure the following settings are correctly
 
 > KibanaBaseUrl
 
-> ???Elastic username/password
-
-> ???Elastic host(Elastic URL minus the https://)
-
-> ???change port to 443
 
 # Edit the Python configuration
 Python AKA SM25
@@ -71,3 +66,24 @@ Ensure the following settings are correctly
 > "Scheme": "_https typically_"
 
 > "Port": "_443 typically_"
+
+# Edit the nginx configuration
+
+`nano nginx.conf` 
+
+Find the section under `location /`
+
+set proxy_pass to your Kibana URL.
+
+# Running paths.sh
+
+Once the values have been set the paths.sh script can be used to create the necessary folders.
+
+The following commands will allow the paths.sh script to run.
+
+`chmod u+x ./paths.sh`
+
+`sudo ./paths.sh`
+
+
+
