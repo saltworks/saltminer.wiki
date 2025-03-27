@@ -1,0 +1,43 @@
+The following steps walk you through downloading and installing SaltMiner.  It is assumed that you are on a Linux system and have Docker installed.  You will also need to be able to run commands with `sudo`.
+
+# Download SaltMiner setup files
+
+From the linux command prompt run the following:
+
+`wget https://raw.githubusercontent.com/saltworks/saltminer-test/refs/heads/main/releases/download/0.0.0/saltminer.zip`
+
+Now unzip the saltminer.zip file using:
+
+`unzip saltminer.zip`
+
+# Editing the .env file
+
+`nano .env` 
+
+Ensure the following settings are correct
+> STACK_VERSION= _this should match your elastic version_
+
+> FLEET_SERVER_URL= _this is the Fleet URL you get from Eastic, see the Elastic setup steps for this information_
+
+
+Note: The Elastic version can be found by clicking this icon in Kibana 
+![image](https://github.com/user-attachments/assets/36158860-e9d0-47bf-bec7-5986debd838b)
+
+# Edit the API configuration
+
+`nano config/saltminer-3.0.0/api/appsettings.json`
+
+Ensure the following settings are correct
+
+> KibanaBaseUrl
+
+> ElasticUsername
+
+> ElasticPassword
+
+> ElasticHttpScheme
+
+> ElasticHost _Elastic URL minus the https://_
+
+> ElasticPort _should be 443 for https_
+
