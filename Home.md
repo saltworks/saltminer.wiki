@@ -6,6 +6,7 @@ Table of Contents:
 * Installation
   * Create an Elastic Search and Kibana instance for SaltMiner
     * [Creating an Elastic instance via Azure](Creating-an-Elastic-instance-via-Azure)
+  * [Docker context and cheat sheet](Docker-context-and-cheat-sheet)
   * Install SaltMiner using Docker
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
