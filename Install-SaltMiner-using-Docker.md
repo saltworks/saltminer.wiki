@@ -41,3 +41,33 @@ Ensure the following settings are correct
 
 > ElasticPort _should be 443 for https_
 
+# Edit the UI-API configuration
+
+`nano config/saltminer-3.0.0/ui-api/appsettings.json`
+
+Ensure the following settings are correctly
+
+> KibanaBaseUrl
+
+> ???Elastic username/password
+
+> ???Elastic host(Elastic URL minus the https://)
+
+> ???change port to 443
+
+# Edit the Python configuration
+Python AKA SM25
+
+`nano config/saltminer-2.5.0/Elastic.json`
+
+Ensure the following settings are correctly
+
+> "Host": "_your elastic url here_"
+
+> "Username": "elastic"
+
+> "Password": "_your elastic password_"
+
+> "Scheme": "_https typically_"
+
+> "Port": "_443 typically_"
