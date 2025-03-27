@@ -75,6 +75,8 @@ Find the section under `location /`
 
 set proxy_pass to your Kibana URL.
 
+set proxy_set_header   Host --your host name here--;
+
 # Running paths.sh
 
 Once the values have been set the paths.sh script can be used to create the necessary folders.
