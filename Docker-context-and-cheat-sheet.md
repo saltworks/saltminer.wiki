@@ -11,9 +11,7 @@ Helpful Docker commands
 | :-- | :-- |
 | `sudo docker -v` | Is Docker installed?|
 | `sudo docker compose version` | Is Docker Compose installed? |
+| `cat /etc/os-release`| Which OS am I using?|
 | ``| |
-| ``| |
-| ``| |
-| ``| |
-cat /etc/os-release
-Which OS am I using?
+
+
