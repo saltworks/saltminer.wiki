@@ -73,9 +73,18 @@ Ensure the following settings are correctly
 
 Find the section under `location /`
 
-set proxy_pass to your Kibana URL.
+Change the following two settings:
 
-set proxy_set_header   Host --your host name here--;
+> set proxy_pass to your Kibana URL;
+
+> set proxy_set_header   Host --your host name here--;
+
+The following shows an example of a working set of settings. 
+Please note **$host MUST be replace with your kiban host** or you will get proxy errors.
+
+> proxy_pass         https://dennis-testing.kb.eastus2.azure.elastic-cloud.com;`
+>                 
+> proxy_set_header   Host dennis-testing.kb.eastus2.azure.elastic-cloud.com;`
 
 # Running paths.sh
 
