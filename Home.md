@@ -5,7 +5,7 @@ Table of Contents:
 * [1. System Requirements](1.-System-Requirements)
 * [2. Installation](2.-Installation)
   * [2.1 Create an Elastic Search and Kibana instance for SaltMiner](2.1-Create-an-Elastic-Search-and-Kibana-instance-for-SaltMiner)
-    * [2.1.1 Creating an Elastic instance via Azure](2.1.1-Creating-an-Elastic-instance-via-Azure)
+    * [2.1.1 Creating an Azure Elastic instance](2.1.1-Creating-an-Azure-Elastic-instance)
     * [2.1.2 ELK Stack Configuration via Elastic.co](2.1.2-ELK-Stack-Configuration-via-Elastic.co)
   * [2.2 Docker context and cheat sheet](2.2-Docker-context-and-cheat-sheet)
   * [2.3 Install SaltMiner using Docker](2.3-Install-SaltMiner-using-Docker)
