@@ -9,7 +9,7 @@ Table of Contents:
     * [2.1.2 ELK Stack Configuration via Elastic.co](2.1.2-ELK-Stack-Configuration-via-Elastic.co)
   * [2.2 Docker context and cheat sheet](2.2-Docker-context-and-cheat-sheet)
   * [2.3 Install SaltMiner using Docker](2.3-Install-SaltMiner-using-Docker)
-  * [Run SaltMiner with Docker](Run-SaltMiner-with-Docker)
+  * [2.4 Run SaltMiner with Docker](2.4-Run-SaltMiner-with-Docker)
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
   * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
