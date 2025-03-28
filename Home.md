@@ -10,6 +10,8 @@ Table of Contents:
   * [2.2 Docker context and cheat sheet](2.2-Docker-context-and-cheat-sheet)
   * [2.3 Install SaltMiner using Docker](2.3-Install-SaltMiner-using-Docker)
   * [2.4 Run SaltMiner with Docker](2.4-Run-SaltMiner-with-Docker)
+* Dashboards and Visualizations
+* Risk Scoring
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
   * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
