@@ -7,6 +7,7 @@ Table of Contents:
   * [2.1 Create an Elastic Search and Kibana instance for SaltMiner](2.1-Create-an-Elastic-Search-and-Kibana-instance-for-SaltMiner)
     * [2.1.1 Creating an Azure Elastic instance](2.1.1-Creating-an-Azure-Elastic-instance)
     * [2.1.2 ELK Stack Configuration via Elastic.co](2.1.2-ELK-Stack-Configuration-via-Elastic.co)
+  * [2.2-Configure-Fleet](2.2-Configure-Fleet)
   * [2.2 Docker context and cheat sheet](2.2-Docker-context-and-cheat-sheet)
   * [2.3 Install SaltMiner using Docker](2.3-Install-SaltMiner-using-Docker)
   * [2.4 Run SaltMiner with Docker](2.4-Run-SaltMiner-with-Docker)
