@@ -18,6 +18,8 @@ Table of Contents:
   * Wiz
 * Dashboards and Visualizations
 * Risk Scoring
+* Development
+  * Branching Strategy
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
   * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
