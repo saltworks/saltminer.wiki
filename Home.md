@@ -19,7 +19,7 @@ Table of Contents:
 * Dashboards and Visualizations
 * Risk Scoring
 * Development
-  * Branching Strategy
+  * [Branching-Strategy](Branching-Strategy)
 * [SaltMiner Schema](SaltMiner-Schema)
   * [ECS Base Fields](ECS-Base-Fields)
   * [Inventory Assets (inventory_assets)](Inventory-Assets-(inventory_assets))
