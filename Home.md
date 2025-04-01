@@ -1,4 +1,4 @@
-Welcome to the saltminer wiki!
+# Welcome to the saltminer wiki!
 
 
 Table of Contents:
