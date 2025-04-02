@@ -18,10 +18,9 @@ main    --------o--------o------------o-----------o----->
                  \        \            \           \
 develop  --o-----o---o----o----o-------o------o----o--->
            \     \       / \           /      /     
-feature   --o--o--\     /   --o--o--o-/      /      
-                   \   /                     /       
-hotfix              --o                     /        
-                                           /         
+release  --o--o---------/----o--o--o-/
+                 \       /
+feature   --o--o--\-----/      
                                           /          
 hotfix                                   /           
                                         --o--o       
@@ -43,14 +42,26 @@ hotfix                                   /
 - May be unstable at times but should always be working toward a stable release
 - No direct commits except for minor changes and documentation
 
-### Feature Branches (`feature/*`)
+### Release Branches (`release/*`)
 
 - Always branch from: `develop`
 - Always merge back into: `develop`
+- Naming convention: `release/xx.xx.xx`
+- Represents development of new release or significant enhancements
+- Should last thru the development of an individual release
+- Must be merged using pull requests with code review
+
+
+### Feature Branches (`feature/*`)
+
+- Always branch from: `release/*`
+- Always merge back into: `release/*`
 - Naming convention: `feature/feature-name`
 - Represents development of new features or significant enhancements
 - Should be short-lived when possible
 - Must be merged using pull requests with code review
+
+
 
 ### Hotfix Branches (`hotfix/*`)
 
