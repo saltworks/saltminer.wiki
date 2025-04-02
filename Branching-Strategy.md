@@ -10,6 +10,7 @@ Our repository maintains the following primary branches:
 
 - **`main`** - Production-ready code that represents released versions
 - **`develop`** - Integration branch for ongoing development work
+- **`release/*`** - Used to develop a specific branch the result of which is a Release Candidate or alpha version
 - **`feature/*`** - Feature-specific branches for new development
 - **`hotfix/*`** - Emergency fixes for production or development issues
 
