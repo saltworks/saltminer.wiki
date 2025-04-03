@@ -18,6 +18,7 @@ Table of Contents:
   * Wiz
 * Dashboards and Visualizations
 * Risk Scoring
+* Elastic Administration
 * Development
   * [Branching-Strategy](Branching-Strategy)
 * [SaltMiner Schema](SaltMiner-Schema)
