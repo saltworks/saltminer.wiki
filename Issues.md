@@ -1,4 +1,5 @@
 
+
 Issue specific fields
 
 | Field | Description |
@@ -37,17 +38,18 @@ vulnerability.score.base | Scores can range from 0.0 to 10.0, with 10.0 being th
 vulnerability.score.environmental | Scores can range from 0.0 to 10.0, with 10.0 being the most severe. Environmental scores cover an assessment for any modified Base metrics, confidentiality, integrity, and availability requirements. For example (CVSS v3.1 Specification Document )  <br/>type: float  <br/>engagement: Not Used  <br/>example: 5.5 vulnerability.score.environmental 0 to 10 score. Environmental scores cover an assessment for any modified Base metrics, confidentiality, integrity, and availability requirements. ECS – Scores can range from 0.0 to 10.0, with 10.0 being the most severe No Yes float vulnerability.score.environmental 5.5
 vulnerability.score.temporal | Scores can range from 0.0 to 10.0, with 10.0 being the most severe. Temporal scores cover an assessment for code maturity, remediation level, and confidence. For example (CVSS v3.1 Specification Document )  <br/>type: float  <br/>engagement: Not Used
 vulnerability.score.version | The National Vulnerability Database (NVD) provides qualitative severity rankings of “Low”, “Medium”, and “High” for CVSS v2.0 base score ranges in addition to the severity ratings for CVSS v3.0 as they are defined in the CVSS v3.0 specification. CVSS is owned and managed by FIRST.Org, Inc. (FIRST), a US-based non-profit organization, whose mission is to help computer security incident response teams across the world. For example (NVD – Vulnerability Metrics )  <br/>type: keyword  <br/>engagement: Not Used example: 2.0
-vulnerability.proof | Pentest markdown field containing proof of found vulnerability  <br/>required: No, if null can be set to ““  <br/>type: text  <br/>engagement: Visible, Optional, Markdown
-vulnerability.details | Pentest markdown field containing details of found vulnerability  <br/>required: No, if null can be set to ““  <br/>type: text  <br/>engagement: Visible, Optional, Markdown
-vulnerability.implication | Pentest markdown field containing implications of found vulnerability  <br/>required: No, if null can be set to ““  <br/>type: text  <br/>engagement: Visible, Optional, Markdown
-vulnerability.recommendation | Pentest markdown field containing recommendation for resolution of found vulnerability required: No, if null can be set to ““ type: text engagement: Visible, Optional, Markdown
-vulnerability.references | Pentest markdown field containing references for found vulnerability required: No, if null can be set to ““ type: text engagement: Visible, Optional, Markdown
 vulnerability.category | The type of system or architecture that the vulnerability affects. These may be platform-specific (for example, Debian or SUSE) or general (for example, Database or Firewall). For example (Qualys vulnerability categories) This field must be an array. type: keyword Engagement: Not Used Note: this field should contain an array of values. example: [“Firewall”]
 vulnerability.source_severity | "Critical"
 vulnerability.days_to_close | null
 vulnerability.severity_level | 1
 vulnerability.audit | { "auditor": "", "audited": false, "last_audit": null }
-vulnerability.testing_instructions | null
+| | **PenTest fields**: The following fields are non-ECS standard but are stored here as they directly relate to the vulnerability.  It is out intention to request they be added to the standard ECS schema.
+vulnerability.proof | Pentest markdown field containing proof of found vulnerability  <br/>required: No, if null can be set to ““  <br/>type: text  <br/>engagement: Visible, Optional, Markdown
+vulnerability.details | Pentest markdown field containing details of found vulnerability  <br/>required: No, if null can be set to ““  <br/>type: text  <br/>engagement: Visible, Optional, Markdown
+vulnerability.implication | Pentest markdown field containing implications of found vulnerability  <br/>required: No, if null can be set to ““  <br/>type: text  <br/>engagement: Visible, Optional, Markdown
+vulnerability.recommendation | Pentest markdown field containing recommendation for resolution of found vulnerability required: No, if null can be set to ““ type: text engagement: Visible, Optional, Markdown
+vulnerability.references | Pentest markdown field containing references for found vulnerability required: No, if null can be set to ““ type: text engagement: Visible, Optional, Markdown
+vulnerability.testing_instructions | Pentest markdown field containing testing instructions or notes telling a tester how to test for the issue.
 | | The following fields are SaltMiner specific fields and are extensions to the ECS standard
 saltminer.is_vulnerability | Whether the issue is a vulnerability or not (always has a value) true In some cases, we may end up loading ‘best practice’ or ‘fyi’ entries that aren’t actually vuls type: boolean engagement: Not Used
 saltminer.report_id | The unique report or scan identification number as provided by the scanning vendor type: keyword engagement: Not Used 1205
