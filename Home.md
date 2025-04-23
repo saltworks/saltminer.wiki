@@ -11,7 +11,7 @@ Table of Contents:
   * [2.2 Docker context and cheat sheet](2.2-Docker-context-and-cheat-sheet)
   * [2.3 Install SaltMiner using Docker](2.3-Install-SaltMiner-using-Docker)
   * [2.4 Run SaltMiner with Docker](2.4-Run-SaltMiner-with-Docker)
-* Source Adapters
+* [3. Source Adapters](3.-Source-Adapters)
   * CheckMarx
   * Fortify-On-Demand
   * Fortify SSC
