@@ -1,6 +1,6 @@
-# GitLab
+# Oligo
 
-Edit the GitLab configuration file:
+Edit the Oligo configuration file:
 
     sudo nano /etc/saltworks/saltminer/agent/SourceConfigs/OligoConfig.json 
 
