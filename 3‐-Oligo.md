@@ -23,9 +23,9 @@ Set the following settings on the Add Schedule Job
 
 * Description: -Any description can be used-
 
-* Option: `AgenCron`
+* Option: `AgentCron`
 
-* Parameters: `sync -c Oligo`
+* Parameters: `sync -c Oligo -r`
 
 * Type: `Command`
 
