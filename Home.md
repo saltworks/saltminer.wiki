@@ -37,3 +37,6 @@ Table of Contents:
 
 Links:
 * [SaltMiner Videos on YouTube](https://www.youtube.com/watch?v=ZJEZx8_R_ag&list=PLyNtjF4T0Sdg6ACqK-CW5g32THzveJXIL)
+
+
+* [SaltMiner FAQ](SaltMiner-FAQ)
